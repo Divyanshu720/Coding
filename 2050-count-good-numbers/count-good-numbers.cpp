@@ -5,10 +5,6 @@ public:
         if (b==0){
             return 1;
         }
-                if(b<0){
-            a = 1/a;
-            b=-b;
-        }
         long long half = pow(a,b/2);
         long long result = (half*half)%M;
         if (b%2==1){
